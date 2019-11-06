@@ -110,7 +110,8 @@ data = dataFlattened.map(d=>{
     dashArray:'',              // We can have stripped edges, you should specify dashArray for it (google: svg dashArray)
     expanded:expanded          // If we want node to be expanded
   } 
-})```
+})
+```
 
 
 See this [org-chart notebook](https://observablehq.com/@bumbeishvili/d3-v5-organization-chart) for more exploration
