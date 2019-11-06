@@ -2,6 +2,16 @@ Chart card content is pure HTML, you have ability to generate it's content as yo
 
 Suppose, in the example bellow  `dataFlattened` is your data. which has following structure:
 ```javascript
+[{
+  name: "Ian Devling"
+  imageUrl: "https://raw.githubusercontent.com/bumbeishvili/Ass…s/master/Projects/D3/Organization%20Chart/cto.jpg"
+  area: "Corporate"
+  office: "CTO office"
+  unit: Object {type: "business", value: "Business first"}
+  positionName: "Cheaf Executive Officer "
+  id: "O-1"
+  parentId: null
+},
 {
   name: "Davolio Nancy"
   imageUrl: "https://raw.githubusercontent.com/bumbeishvili/Ass…ster/Projects/D3/Organization%20Chart/general.jpg"
@@ -10,7 +20,7 @@ Suppose, in the example bellow  `dataFlattened` is your data. which has followin
   positionName: "CTO "
   id: "O-2"
   parentId: "O-1"
-}
+}]
 ```
   You can use this `map` function to generate desired content
 
