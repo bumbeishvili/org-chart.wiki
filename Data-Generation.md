@@ -1,8 +1,8 @@
 Chart card content is pure HTML, you have ability to generate it's content as you want. Some properties like node card dimension, node image corner shape, colors e.t.c are predefined. 
 
-Suppose, in the example bellow  `dataFlattened` is your data. which has following structure:
+Suppose, in the example bellow  `myData` is your data. which has following structure:
 ```javascript
-[{
+myData = [{
   name: "Ian Devling"
   imageUrl: "https://raw.githubusercontent.com/bumbeishvili/Ass…s/master/Projects/D3/Organization%20Chart/cto.jpg"
   area: "Corporate"
@@ -26,7 +26,7 @@ Suppose, in the example bellow  `dataFlattened` is your data. which has followin
 
 
 ```javascript
-data = dataFlattened.map(d=>{
+data = myData.map(d=>{
   const width = Math.round(Math.random()*50+300);
   const height = Math.round(Math.random()*20+130);
   const cornerShape = ['ORIGINAL','ROUNDED','CIRCLE'][Math.round(Math.random()*2)];
