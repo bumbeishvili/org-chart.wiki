@@ -1,6 +1,18 @@
 Chart card content is pure HTML, you have ability to generate it's content as you want. Some properties like node card dimension, node image corner shape, colors e.t.c are predefined. 
 
-Suppose, in the example bellow  `dataFlattened` is your data.   You can use this `map` function to generate desired content
+Suppose, in the example bellow  `dataFlattened` is your data. which has following structure:
+```javascript
+{
+  name: "Davolio Nancy"
+  imageUrl: "https://raw.githubusercontent.com/bumbeishvili/Ass…ster/Projects/D3/Organization%20Chart/general.jpg"
+  office: "CEO office"
+  unit: Object {type: "business", value: "Business one"}
+  positionName: "CTO "
+  id: "O-2"
+  parentId: "O-1"
+}
+```
+  You can use this `map` function to generate desired content
 
 
 ```javascript
